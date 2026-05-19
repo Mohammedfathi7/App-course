@@ -1,0 +1,17 @@
+{
+  "name": "app-courses",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/App.js",
+  "scripts": {
+    "start": "node src/App.js",
+    "dev": "nodemon --experimental-transform-types --no-warnings src/App.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
